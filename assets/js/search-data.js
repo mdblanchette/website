@@ -30,7 +30,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/contact/";
           },
-        },{id: "post-multimodal-ai-assistant-my-gpt-4o-alternative",
+        },{id: "post-smart-debt-settler",
+      
+        title: "Smart Debt Settler",
+      
+      description: "making the experience of handling finances after a night out not annoying",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/project/2024/smart-debt-settler/";
+        
+      },
+    },{id: "post-multimodal-ai-assistant-my-gpt-4o-alternative",
       
         title: "MultiModal AI Assistant, My GPT-4o Alternative",
       
