@@ -190,10 +190,26 @@ ul.task-list input[type="checkbox"] {
   color: var(--global-theme-color);
 }
 
-// Profile
+// About page layout
+
+.about-content {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.about-text {
+  flex: 1;
+}
 
 .profile {
-  width: 100%;
+  flex-shrink: 0;
+  max-width: 300px;
+
+  img {
+    max-width: 100%;
+  }
 
   .more-info {
     margin-bottom: 5px;
@@ -207,23 +223,14 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
-.profile.float-right {
-  margin-left: 1rem;
-}
+@media (max-width: 575px) {
+  .about-content {
+    flex-direction: column-reverse;
+    align-items: center;
+  }
 
-.profile.float-left {
-  margin-right: 1rem;
-}
-
-@media (min-width: 576px) {
   .profile {
-    width: 30%;
-
-    .address {
-      p {
-        display: block;
-      }
-    }
+    max-width: 180px;
   }
 }
 
