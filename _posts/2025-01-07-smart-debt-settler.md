@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Smart Debt Settler
-date: 2024-06-01 00:00:00
+date: 2025-01-07 00:00:00
 description: making the experience of handling finances after a night out not annoying
 tags: debt-simplification
 categories: personal-projects
