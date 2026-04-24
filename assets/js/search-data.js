@@ -31,7 +31,7 @@ ninja.data = [{
       section: "Posts",
       handler: () => {
         
-          window.location.href = "/project/2024/smart-debt-settler/";
+          window.location.href = "/project/2025/smart-debt-settler/";
         
       },
     },{id: "post-multimodal-ai-assistant-my-gpt-4o-alternative",
