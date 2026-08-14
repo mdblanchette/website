@@ -8,7 +8,7 @@ pagination:
   enabled: true
   collection: posts
   permalink: /page/:num/
-  per_page: 
+  per_page:
   sort_field: date
   sort_reverse: true
   trail:
@@ -22,6 +22,7 @@ pagination:
 {% assign blog_description_size = site.blog_description | size %}
 
 {% if blog_name_size > 0 or blog_description_size > 0 %}
+
   <div class="header-bar">
     <h1>{{ site.blog_name }}</h1>
     <h2>{{ site.blog_description }}</h2>
@@ -70,6 +71,7 @@ pagination:
       </div>
     </div>
     <hr>
+
 {% endif %}
 
   <ul class="post-list">
@@ -150,6 +152,7 @@ pagination:
     {% endif %}
     </li>
     {% endfor %}
+
   </ul>
 
 {% if page.pagination.enabled %}

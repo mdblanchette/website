@@ -9,10 +9,9 @@
     "phone": "",
     "url": "",
     "summary": "",
-    "location": {
-    },
+    "location": {},
     "profiles": [
-            {
+      {
         "network": "GitHub",
         "username": "your-username",
         "url": "https://github.com/your-username"
@@ -32,8 +31,10 @@
       "startDate": "2024-07-01",
       "endDate": "2024-08-13",
       "summary": "",
-      "highlights": ["Developed RNN and DCNN TensorFlow models based on a research paper to predict knee joint angles from sEMG muscle signal data with 85% accuracy for real-time prosthetic and exoskeleton control.", 
-      "Prototyped an AI-powered medical diagnosis chatbot integrating MongoDB, Llama 3.1, and Retrieval-Augmented Generation (RAG) to streamline medical consultations and provide symptom-based diagnoses through semantic search."]
+      "highlights": [
+        "Developed RNN and DCNN TensorFlow models based on a research paper to predict knee joint angles from sEMG muscle signal data with 85% accuracy for real-time prosthetic and exoskeleton control.",
+        "Prototyped an AI-powered medical diagnosis chatbot integrating MongoDB, Llama 3.1, and Retrieval-Augmented Generation (RAG) to streamline medical consultations and provide symptom-based diagnoses through semantic search."
+      ]
     },
     {
       "name": "Deloitte",
@@ -42,9 +43,11 @@
       "startDate": "2023-06-26",
       "endDate": "2023-08-31",
       "summary": "",
-      "highlights": ["Optimized ServiceNow workflows to design and implement strategic portfolios and management dashboards, serving HR personnel, employees, and customers across 4 large corporations.", 
-      "Ensured high-quality cross-cultural communication by supervising and performing 150 to 200 Chinese-English translations daily for ServiceNow dashboard messages and notifications.",
-      "Produced real-time meeting minutes for 2 to 5 stakeholders, distilling key action points, decisions, and agreements. Reduced follow-up time by 25% by ensuring clear documentation and actionable insights for all participants."]
+      "highlights": [
+        "Optimized ServiceNow workflows to design and implement strategic portfolios and management dashboards, serving HR personnel, employees, and customers across 4 large corporations.",
+        "Ensured high-quality cross-cultural communication by supervising and performing 150 to 200 Chinese-English translations daily for ServiceNow dashboard messages and notifications.",
+        "Produced real-time meeting minutes for 2 to 5 stakeholders, distilling key action points, decisions, and agreements. Reduced follow-up time by 25% by ensuring clear documentation and actionable insights for all participants."
+      ]
     },
     {
       "name": "Project Melo",
@@ -53,9 +56,11 @@
       "startDate": "2022-01-01",
       "endDate": "2022-07-01",
       "summary": "",
-      "highlights": ["Co-founded McDonald’s HK’s first youth-led committee alongside Bowtie CEO Fred Ngan and Miss Hong Kong 2015 Winner Louisa Mak, advising McDonald’s HK CEO Randy Lai and board members on youth-related strategies and curating the “Coach McNugget Art World” Exhibition featuring 20+ artworks for the brand’s 40th anniversary.", 
-      "Selected as one of 20 fellows from 200+ applicants to drive social empowerment initiatives with 45+ prominent Hong Kong CEOs and business leaders.",
-      "Delivered a TED-style talk to 500+ global CEOs to advocate for our youth-driven initiatives."]
+      "highlights": [
+        "Co-founded McDonald’s HK’s first youth-led committee alongside Bowtie CEO Fred Ngan and Miss Hong Kong 2015 Winner Louisa Mak, advising McDonald’s HK CEO Randy Lai and board members on youth-related strategies and curating the “Coach McNugget Art World” Exhibition featuring 20+ artworks for the brand’s 40th anniversary.",
+        "Selected as one of 20 fellows from 200+ applicants to drive social empowerment initiatives with 45+ prominent Hong Kong CEOs and business leaders.",
+        "Delivered a TED-style talk to 500+ global CEOs to advocate for our youth-driven initiatives."
+      ]
     }
   ],
   "volunteer": [

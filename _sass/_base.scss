@@ -314,7 +314,7 @@ ul.task-list input[type="checkbox"] {
 
   .navbar-brand.social {
     padding-bottom: 0;
-    padding-top: 0;;
+    padding-top: 0;
     font-size: 1.2rem;
 
     a {
@@ -1354,37 +1354,37 @@ ninja-keys::part(ninja-input-wrapper) {
 
 // Buttons
 .btn-resume {
-    display: inline-block;
-    padding: 10px 20px;
-    background-color: var(--global-theme-color);
-    color: var(--global-bg-color);
-    text-decoration: none;
-    border-radius: 5px;
-    transition: background-color 0.3s ease;
-    border: none;
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: var(--global-theme-color);
+  color: var(--global-bg-color);
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+  border: none;
 }
 
 .btn-resume:hover {
-    background-color: var(--global-hover-color);
-    color: var(--global-hover-text-color);
-    text-decoration: none;
+  background-color: var(--global-hover-color);
+  color: var(--global-hover-text-color);
+  text-decoration: none;
 }
 
 .btn-contact {
-    display: inline-block;
-    padding: 10px 20px;
-    background-color: var(--global-bg-color);
-    color: var(--global-theme-color);
-    text-decoration: none;
-    border-radius: 5px;
-    transition: background-color 0.3s ease;
-    border: none;
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: var(--global-bg-color);
+  color: var(--global-theme-color);
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+  border: none;
 }
 
 .btn-contact:hover {
-    background-color: var(--global-hover-color);
-    color: var(--global-hover-text-color);
-    text-decoration: none;
+  background-color: var(--global-hover-color);
+  color: var(--global-hover-text-color);
+  text-decoration: none;
 }
 
 .article-grid {
