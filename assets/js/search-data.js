@@ -23,7 +23,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/contact/";
           },
-        },{id: "post-smart-debt-settler",
+        },{id: "post-building-a-trilingual-anki-pipeline-with-ios-shortcuts-and-the-claude-api",
+      
+        title: "Building a Trilingual Anki Pipeline with iOS Shortcuts and the Claude API",
+      
+      description: "a flashcard creation pipeline that lives in a text box",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/project/2026/add-trilingual-anki/";
+        
+      },
+    },{id: "post-smart-debt-settler",
       
         title: "Smart Debt Settler",
       
