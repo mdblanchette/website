@@ -51,14 +51,14 @@ module Jekyll
         @@mtimes[path] = mtime
 
         FileUtils.mkdir_p(File.dirname(dest_path))
+        content = File.read(path, encoding: 'UTF-8')
         begin
-          content = File.read(path)
           content = @terser.compile(content)
-          File.open(dest_path, 'w') do |f|
-            f.write(content)
-          end
         rescue => e
-          STDERR.puts "Terser Exception: #{e.message}"
+          STDERR.puts "Terser Exception on #{File.join(@dir, @name)}: #{e.message} (copying file unminified)"
+        end
+        File.open(dest_path, 'w:UTF-8') do |f|
+          f.write(content)
         end
 
         true

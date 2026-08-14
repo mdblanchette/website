@@ -223,6 +223,8 @@ defaults:
 
 sass:
   style: compressed
+  quiet_deps: true # hide deprecation warnings coming from vendored scss (font-awesome, tabler-icons, ...)
+  silence_deprecations: [import] # main.scss still uses @import; silence until the theme migrates to @use
 
 # -----------------------------------------------------------------------------
 # Jekyll Minifier
