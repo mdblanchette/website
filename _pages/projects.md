@@ -8,7 +8,7 @@ pagination:
   enabled: true
   collection: posts
   permalink: /page/:num/
-  per_page:
+  per_page: 20
   sort_field: date
   sort_reverse: true
   trail:
