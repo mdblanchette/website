@@ -23,7 +23,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/contact/";
           },
-        },{id: "post-building-a-trilingual-anki-pipeline-with-ios-shortcuts-and-the-claude-api",
+        },{id: "post-georisk-spark-does-federal-disaster-aid-follow-the-damage",
+      
+        title: "GeoRisk-Spark: Does Federal Disaster Aid Follow the Damage?",
+      
+      description: "a pyspark pipeline comparing federal disaster aid with recorded storm damage across u.s. counties",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/project/2026/georisk-spark/";
+        
+      },
+    },{id: "post-building-a-trilingual-anki-pipeline-with-ios-shortcuts-and-the-claude-api",
       
         title: "Building a Trilingual Anki Pipeline with iOS Shortcuts and the Claude API",
       
@@ -32,6 +43,39 @@ ninja.data = [{
       handler: () => {
         
           window.location.href = "/project/2026/add-trilingual-anki/";
+        
+      },
+    },{id: "post-volatility-regimes-and-blending-trend-following-with-counter-trend-strategies",
+      
+        title: "Volatility Regimes and Blending Trend-Following with Counter-Trend Strategies",
+      
+      description: "testing whether switching between trend-following and counter-trend strategies by volatility regime improves risk-adjusted returns",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/project/2026/volatility-regimes/";
+        
+      },
+    },{id: "post-fine-tuning-a-vision-language-model-for-science-qa",
+      
+        title: "Fine-Tuning a Vision-Language Model for Science QA",
+      
+      description: "fine-tuning a small vision-language model to answer multiple-choice science questions about diagrams",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/project/2026/vlm-science-qa/";
+        
+      },
+    },{id: "post-scaling-laws-for-symbolic-music-language-models",
+      
+        title: "Scaling Laws for Symbolic Music Language Models",
+      
+      description: "training transformers and lstms on 3.7 billion tokens of sheet music to see if scaling laws hold outside of text",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/project/2025/music-scaling-laws/";
         
       },
     },{id: "post-smart-debt-settler",
