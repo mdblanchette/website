@@ -23,7 +23,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/contact/";
           },
-        },{id: "post-georisk-spark-does-federal-disaster-aid-follow-the-damage",
+        },{id: "post-poker-leak-finder",
+      
+        title: "Poker Leak Finder",
+      
+      description: "a dashboard that finds the habits costing me chips in online poker",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/project/2026/poker-leak-finder/";
+        
+      },
+    },{id: "post-georisk-spark-does-federal-disaster-aid-follow-the-damage",
       
         title: "GeoRisk-Spark: Does Federal Disaster Aid Follow the Damage?",
       
