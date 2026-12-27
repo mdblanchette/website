@@ -7,7 +7,11 @@ tags: poker statistics data-visualization
 categories: personal-projects
 ---
 
-I play poker on [PokerNow](https://www.pokernow.club), usually a few hands at a time, and I wanted to know which habits were costing me chips without keeping notes by hand. PokerNow lets you download a log of every hand, so I built a tool that reads it.
+I play poker pretty often on [PokerNow](https://www.pokernow.club), and I've started learning a bit of GTO (Game Theory Optimal) play. It's super interesting but also really complex, so I wanted a simpler, more straightforward way to evaluate myself while I study the theory seriously on the side.
+
+PokerNow lets you download a log of every hand, so I built a tool that reads it and objectively shows me my "leaks", i.e. the habits that are costing me chips in the long run.
+
+Note: this app is ENTIRELY VIBECODED, so I take no credit for the code at all, but it was fun to make nonetheless!
 
 **Poker Leak Finder** does three things:
 
@@ -24,6 +28,4 @@ I play poker on [PokerNow](https://www.pokernow.club), usually a few hands at a 
     A tour of the tool, using 800 hands from a simulated player.
 </div>
 
-The hard part was avoiding false alarms. Over a small number of hands almost anything can look like a leak, so a habit only counts once it's at least 97% likely to be outside its healthy range. After the flop I can't see anyone else's cards, so the tool estimates my equity twice, against tight and loose opponents, and only calls a play a mistake if it loses against both.
-
-It's a single web page with no server behind it, and I built it with Claude.
+The hard part is avoiding false alarms. Over a small number of hands almost anything can look like a leak, so a habit only counts once it's at least 97% likely to be outside its healthy range. After the flop I can't see anyone else's cards, so the tool estimates my equity twice, against tight and loose opponents, and only calls a play a mistake if it loses against both.
