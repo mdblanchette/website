@@ -7,7 +7,7 @@ tags: poker statistics data-visualization
 categories: personal-projects
 ---
 
-I play poker pretty often on [PokerNow](https://www.pokernow.club), and I've started learning a bit of GTO (Game Theory Optimal) play. It's super interesting but also really complex, so I wanted a simpler, more straightforward way to evaluate myself while I study the theory seriously on the side.
+I play poker pretty often on [PokerNow](https://www.pokernow.com), and I've started learning a bit of GTO (Game Theory Optimal) play. It's super interesting but also really complex, so I wanted a simpler, more straightforward way to evaluate myself while I study the theory seriously on the side.
 
 PokerNow lets you download a log of every hand, so I built a tool that reads it and objectively shows me my "leaks", i.e. the habits that are costing me chips in the long run.
 
